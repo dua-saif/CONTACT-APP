@@ -1,0 +1,207 @@
+/* Reset some defaults and set font */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #007BFF; /* Blue background */
+
+    /* Remove flex centering here for top aligned content */
+}
+
+/* Style links like buttons */
+a.btn-primary {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    background-color: #0056b3; /* Darker blue */
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    margin: 0; /* Remove margin here, controlled in container */
+    display: inline-block;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+a.btn-primary:hover {
+    background-color: #003974;
+}
+
+/* Style buttons */
+button.btn-primary {
+    background-color: #0056b3; /* Darker blue */
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 0; /* Remove margin here */
+    transition: background-color 0.3s ease;
+    font-weight:bold ;
+}
+button.btn-primary:hover {
+    background-color: #003974;
+}
+
+/* Container for buttons - side by side */
+.button-group {
+    display: flex;
+    justify-content: center;  /* center horizontally */
+    gap: 10px;                /* space between buttons */
+    margin: 20px 0 0 0;       /* top margin only */
+}
+
+/* Make all buttons and links inside .button-group equal width */
+.button-group > button.btn-primary,
+.button-group > a.btn-primary {
+    flex: 1;
+    max-width: 140px;
+    padding: 8px 0;
+}
+
+/* Container box */
+.container {
+    max-width: 520px;
+    width: 100%;
+    margin: 40px auto 0 auto;
+    background: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+/* Headings */
+h1 {
+    color: black;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Form paragraphs */
+.contact-form p {
+    margin-bottom: 15px;
+    color: #155724;
+}
+
+/* Labels */
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: darkblue;
+}
+
+/* Inputs and textarea */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+    font-size: 14px;
+}
+
+/* Textarea height */
+.contact-form textarea {
+    min-height: 100px;
+}
+
+/* Success message */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Container for saved messages */
+.saved-messages-container {
+    max-width: 520px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px 35px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    text-align: left;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.saved-messages-container h1 {
+    color: black;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* List styling */
+.saved-messages-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Each message item */
+.saved-messages-list li {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Name styling */
+.saved-messages-list strong.name {
+    color: blue;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Email styling */
+.saved-messages-list span.email {
+    font-style: italic;
+    color: #555;
+    margin-left: 8px;
+}
+
+/* Subject and message spacing */
+.saved-messages-list em {
+    display: inline-block;
+    font-style: normal;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Date styling */
+.saved-messages-list small.sent-date {
+    color: black;
+    font-style: normal;
+    font-size: 12px;
+    display: block;
+    margin-top: 8px;
+}
+
+/* Back to home button container */
+.back-button-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Style for the Back to Home button */
+.back-button-container a.btn-primary {
+    background-color: #0056b3;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.back-button-container a.btn-primary:hover {
+    background-color: #003974;
+}

@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saved Contact Messages</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="saved-messages-container">
+        <h1>Saved Contact Messages</h1>
+        <ul class="saved-messages-list">
+            {% for msg in messages %}
+                <li>
+                    <strong class="name">{{ msg.name }}</strong>
+                    <span class="email">({{ msg.email }})</span><br>
+                    
+                    <em>Subject:</em> {{ msg.subject }}<br>
+                    <em>Message:</em> {{ msg.message }}<br>
+                    <small class="sent-date">Sent at: {{ msg.sent_at }}</small>
+                </li>
+            {% empty %}
+                <li>No messages found.</li>
+            {% endfor %}
+        </ul>
+
+        <div class="back-button-container">
+            <a href="{% url 'home' %}" class="btn-primary">Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
+

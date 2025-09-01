@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: contact_project
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn contact_project.wsgi:application
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: contact_project.settings
+      - key: PYTHON_VERSION
+        value: "3.10"
+      - key: DATABASE_URL
+        value: postgresql://neondb_owner:npg_krQulVdXM4s1@ep-rapid-butterfly-ag383lfa-pooler.c-2.eu-central-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
